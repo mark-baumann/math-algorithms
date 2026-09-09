@@ -19,6 +19,24 @@ theoretischen Wert verglichen.
 | 4 | [Wahrscheinlichkeit und Informationstheorie](notebooks/04_wahrscheinlichkeit_und_informationstheorie.ipynb) | Jensen-Ungleichung, Shannon-Entropie, Gibbs-Ungleichung, KL-Divergenz, Maximum-Likelihood, Transinformation | ~75 min |
 | 5 | [Aktivierungsfunktionen und Nichtlinearität](notebooks/05_aktivierungsfunktionen_und_nichtlinearitaet.ipynb) | Universelle Approximation, Sigmoid und Tanh, ReLU-Varianten, Softmax-Jacobi-Matrix, Gradientenfluss, Initialisierung | ~70 min |
 
+## In Google Colab ausführen
+
+Alle fünf Notebooks laufen vollständig in Google Colab — ohne lokale Installation und ohne GUI.
+Einfach oben im Notebook auf das **„Open in Colab"-** Abzeichen klicken oder direkt öffnen:
+
+| Nr. | In Colab öffnen |
+|-----|-----------------|
+| 1 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mark-baumann/mathe-algorithmen/blob/main/notebooks/01_vektorraeume_normen_und_distanzmetriken.ipynb) |
+| 2 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mark-baumann/mathe-algorithmen/blob/main/notebooks/02_differentialrechnung_und_gradientenverfahren.ipynb) |
+| 3 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mark-baumann/mathe-algorithmen/blob/main/notebooks/03_integralrechnung_und_numerische_quadratur.ipynb) |
+| 4 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mark-baumann/mathe-algorithmen/blob/main/notebooks/04_wahrscheinlichkeit_und_informationstheorie.ipynb) |
+| 5 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mark-baumann/mathe-algorithmen/blob/main/notebooks/05_aktivierungsfunktionen_und_nichtlinearitaet.ipynb) |
+
+Die Notebooks sind für den Betrieb in Colab vorbereitet: Die Setup-Zelle lädt automatisch alle
+benötigten Pakete (`numpy`, `scipy`, `matplotlib`), die in Colab vorinstalliert sind. Es gibt keine
+GUI- oder Streamlit-Komponenten — der gesamte Inhalt ist reines Notebook, das von oben nach unten
+läuft.
+
 Die Notebooks bauen aufeinander auf und verweisen wechselseitig aufeinander — die
 Cauchy–Schwarz-Ungleichung aus Notebook 1 begründet den steilsten Abstieg in Notebook 2, die
 Konditionszahl aus Notebook 2 erklärt das Verhalten tiefer Netze in Notebook 5. Sie lassen sich
@@ -56,6 +74,10 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
+Alternativ laufen alle Notebooks **ohne Installation** direkt in Google Colab — siehe oben. In
+Colab sind `numpy`, `scipy` und `matplotlib` bereits vorinstalliert; die Setup-Zelle benötigt
+keinerlei zusätzliche Pakete.
+
 Alle Notebooks laufen ohne weitere Konfiguration von oben nach unten durch. Sämtliche
 stochastischen Experimente verwenden einen festen Seed, die Ausgaben sind daher exakt
 reproduzierbar.
@@ -85,7 +107,7 @@ Regressionstest der Reihe.
 | NumPy | numerische Kernoperationen |
 | SciPy | adaptive Quadratur, Legendre-Knoten, Fehlerfunktion |
 | Matplotlib | sämtliche Abbildungen |
-| JupyterLab | Ausführungsumgebung |
+| JupyterLab | Ausführungsumgebung (lokal; in Colab nicht erforderlich) |
 
 ## Autor
 
